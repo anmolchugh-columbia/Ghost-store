@@ -5,13 +5,13 @@
     {
       "name": "Ghost Store",
       "package": "com.anmol.ghoststore",
-      "versionName": "2.4",
-      "versionCode": 15,
+      "versionName": "2.5",
+      "versionCode": 16,
       "description": "Your personal Fire TV app store. Self-updates from here.",
       "color": "#1463D8",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v24.apk.b64",
-      "sha256": "46c44c8033d78d125167c6294fff630bd77f5baf206009fe32119606196a3685",
-      "sizeBytes": 259087
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v25.apk.b64",
+      "sha256": "7a5d3e6939b5bcc2c39b84d2873c2da405b48bedd00309cf8bccc40325c68428",
+      "sizeBytes": 263183
     },
     {
       "name": "Neon Rush",
@@ -40,7 +40,7 @@
       "package": "com.anmol.blacklinerally",
       "versionName": "0.2.0",
       "versionCode": 1,
-      "description": "Original couch racing for 1–4 players. Split-screen 3D Harbor Loop, phone controllers, AI rivals, drift, boost, and pause. Self-contained Fire TV host.",
+      "description": "Original couch racing for 1\u20134 players. Split-screen 3D Harbor Loop, phone controllers, AI rivals, drift, boost, and pause. Self-contained Fire TV host.",
       "color": "#45E1ED",
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v1.apk.b64",
       "sha256": "a6fdebd80dc7f6801a2449ff57a4ac3788051f0fd0fcd643ed0f765109fdd332",
