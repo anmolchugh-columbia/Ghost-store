@@ -16,12 +16,12 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush",
-      "versionName": "1.5",
-      "versionCode": 6,
-      "description": "Split-screen neon racing, D-pad controllers, music/SFX, haptics (Android).",
+      "versionName": "1.6",
+      "versionCode": 7,
+      "description": "Split-screen neon racing, D-pad controllers, dreamy driving music/SFX, haptics (Android).",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v15.apk.b64",
-      "sha256": "c3dbd8ce4f85c1c7246aa0a20e93b3fd357b70b0f58c17677b7b8b3648cc24cf",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v16.apk.b64",
+      "sha256": "de181b78a8392e94fcf6c71e982fdea8c41e0683bd1203a5d186ad0a973a20a1",
       "sizeBytes": 357223
     },
     {
