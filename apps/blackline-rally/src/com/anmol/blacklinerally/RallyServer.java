@@ -26,13 +26,20 @@ public final class RallyServer implements Closeable {
         String id,name,color; boolean ai,finished,boost,connected=true; int streams;
         double s,l,v,energy=55,steer,gas,brake,drift,inputBoost;
         long lastInput=System.currentTimeMillis(),finishTime;
+        double lateral,yaw,health=100,shield,invulnerable,wreck,hitFlash,driftCharge,turbo,aiUse;
+        int hits,wrecks; boolean drifting;
+        String[] inventory=new String[3];
     }
     static final class Room {
         String code,host,phase="lobby",pausedPhase;
         int laps=3; long start,pausedAt,touched=System.currentTimeMillis();
         List<Car> players=new ArrayList<>(),cars=new ArrayList<>();
+        List<RacingRules.Pickup> pickups=new ArrayList<>();
+        List<RacingRules.Bolt> bolts=new ArrayList<>();
+        List<RacingRules.Effect> effects=new ArrayList<>();
+        double raceTime,noticeUntil;String notice="";
     }
-    public RallyServer(AssetManager assets) {this.assets=assets;}
+    public RallyServer(AssetManager assets) throws Exception {this.assets=assets;RacingRules.loadTrack(assets);}
     public void start() throws IOException {
         try {listener=new ServerSocket(8080,32,InetAddress.getByName("0.0.0.0"));}
         catch (BindException used) {listener=new ServerSocket(0,32,InetAddress.getByName("0.0.0.0"));}
@@ -52,42 +59,20 @@ public final class RallyServer implements Closeable {
     private static double clamp(double v,double lo,double hi){return Math.max(lo,Math.min(hi,v));}
     private static double mod(double v,double m){return ((v%m)+m)%m;}
     private static JSONObject obj(Object... pairs) throws JSONException {JSONObject j=new JSONObject();for(int i=0;i<pairs.length;i+=2)j.put((String)pairs[i],pairs[i+1]);return j;}
-    private static void clear(Car p){p.steer=p.gas=p.brake=p.drift=p.inputBoost=0;p.boost=false;}
+    private static void clear(Car p){p.steer=p.gas=p.brake=p.drift=p.inputBoost=0;p.boost=false;p.drifting=false;}
     private Car add(Room r,String name) {Car p=new Car();p.id=token(18);name=name.trim();p.name=name.isEmpty()?"Racer":name.substring(0,Math.min(name.length(),20));p.color=COLORS[r.players.size()];r.players.add(p);r.cars=new ArrayList<>(r.players);return p;}
     private static Car player(Room r,String id){for(Car p:r.players)if(p.id.equals(id))return p;return null;}
-    private void reset(Room r){r.pausedAt=0;r.pausedPhase=null;int i=0;for(Car p:r.cars){p.s=-i*6;p.l=i%2==1?3:-3;p.v=0;p.energy=55;p.finished=false;p.finishTime=0;clear(p);i++;}r.phase="countdown";r.start=System.currentTimeMillis()+3000;}
+    private void reset(Room r){r.pausedAt=0;r.pausedPhase=null;int i=0;for(Car p:r.cars){p.s=-i*6;p.l=i%2==1?3:-3;p.v=0;p.energy=55;p.finished=false;p.finishTime=0;clear(p);i++;}RacingRules.reset(r);r.phase="countdown";r.start=System.currentTimeMillis()+3000;}
     private void pause(Room r){if(r.phase.equals("race")||r.phase.equals("countdown")){r.pausedPhase=r.phase;r.pausedAt=System.currentTimeMillis();r.phase="paused";for(Car p:r.cars)clear(p);}}
     public synchronized void pauseAll(){for(Room r:rooms.values())pause(r);}
-    private void step(Room r,double dt,long now){
-        if(r.phase.equals("countdown")&&now>=r.start)r.phase="race";
-        if(!r.phase.equals("race"))return;
-        for(Car p:r.cars){
-            if(p.finished){p.v=0;continue;}
-            double steer=p.steer,gas=p.gas,brake=p.brake,drift=p.drift,boost=p.inputBoost;
-            if(p.ai){double goal=Math.sin(p.s/34+p.id.charAt(0))*3;steer=clamp((goal-p.l)*.55,-1,1);gas=1;brake=drift=0;boost=p.energy>85?1:0;}
-            else if(now-p.lastInput>650){steer=gas=brake=drift=boost=0;}
-            double off=Math.max(0,Math.abs(p.l)-WIDTH*.47);p.boost=boost>0&&p.energy>0&&p.v>5;
-            double max=(p.ai?37:44)+(p.boost?15:0)-Math.min(off*4,26);
-            p.v=clamp(p.v+(gas*17-brake*30-(gas>0?1.7:7)-off*1.3+(p.boost?17:0))*dt,0,Math.max(8,max));
-            p.l=clamp(p.l+steer*(p.v*.30+1.2)*(drift>0?1.7:1)*dt,-WIDTH*.85,WIDTH*.85);
-            p.s+=p.v*dt*(drift>0?.96:1);
-            p.energy=clamp(p.energy+(p.boost?-34:7+(drift>0&&p.v>12?14:0))*dt,0,100);
-            if(p.s>=r.laps*LENGTH){p.finished=true;p.finishTime=now-r.start;p.v=0;p.boost=false;}
-        }
-        for(int i=0;i<r.cars.size();i++)for(int j=i+1;j<r.cars.size();j++){
-            Car a=r.cars.get(i),b=r.cars.get(j);if(a.finished||b.finished)continue;
-            double ds=mod(a.s-b.s+LENGTH/2,LENGTH)-LENGTH/2,dl=a.l-b.l;
-            if(Math.abs(ds)<4.5&&Math.abs(dl)<2.2){double push=(2.2-Math.abs(dl))*.28,sign=dl==0?(i%2==1?1:-1):Math.signum(dl);a.l=clamp(a.l+push*sign,-WIDTH*.85,WIDTH*.85);b.l=clamp(b.l-push*sign,-WIDTH*.85,WIDTH*.85);(ds<0?a:b).v*=.975;}
-        }
-        boolean done=true;for(Car p:r.players)if(!p.finished)done=false;if(done)r.phase="results";
-    }
+    private void step(Room r,double dt,long now){RacingRules.step(r,dt,now);}
     private JSONObject snapshot(Room r) throws JSONException {
         JSONArray players=new JSONArray(),cars=new JSONArray(),finish=new JSONArray();
         for(Car p:r.players)players.put(obj("id",p.id,"name",p.name,"color",p.color,"connected",p.connected));
         List<Car> sorted=new ArrayList<>(r.cars);Collections.sort(sorted,(a,b) -> a.finished&&b.finished?Long.compare(a.finishTime,b.finishTime):a.finished?-1:b.finished?1:Double.compare(b.s,a.s));
-        int place=1;for(Car p:sorted){cars.put(obj("id",p.id,"name",p.name,"color",p.color,"ai",p.ai,"connected",p.connected,"s",p.s,"l",p.l,"v",p.v,"energy",p.energy,"boost",p.boost,"finished",p.finished,"finishTime",p.finished?p.finishTime:JSONObject.NULL,"place",place++));if(p.finished)finish.put(p.name);}
+        int place=1;for(Car p:sorted){cars.put(obj("id",p.id,"name",p.name,"color",p.color,"ai",p.ai,"connected",p.connected,"s",p.s,"l",p.l,"v",p.v,"energy",p.energy,"boost",p.boost,"finished",p.finished,"finishTime",p.finished?p.finishTime:JSONObject.NULL,"place",place++,"lateral",p.lateral,"yaw",p.yaw,"health",p.health,"shield",p.shield,"wreck",p.wreck,"hitFlash",p.hitFlash,"drifting",p.drifting,"driftCharge",p.driftCharge,"turbo",p.turbo,"hits",p.hits,"inventory",new JSONArray(Arrays.asList(p.inventory))));if(p.finished)finish.put(p.name);}
         long now=System.currentTimeMillis();
-        return obj("code",r.code,"phase",r.phase,"pausedPhase",r.pausedPhase==null?JSONObject.NULL:r.pausedPhase,"start",r.start,"now",now,"laps",r.laps,"length",LENGTH,"players",players,"cars",cars,"finishOrder",finish,"elapsed",r.phase.equals("lobby")?0:Math.max(0,((r.phase.equals("paused")?r.pausedAt:now)-r.start)/1000.0));
+        return RacingRules.enrich(r,obj("code",r.code,"phase",r.phase,"pausedPhase",r.pausedPhase==null?JSONObject.NULL:r.pausedPhase,"start",r.start,"now",now,"laps",r.laps,"length",LENGTH,"players",players,"cars",cars,"finishOrder",finish,"elapsed",r.phase.equals("lobby")?0:Math.max(0,((r.phase.equals("paused")?r.pausedAt:now)-r.start)/1000.0)));
     }
     private static JSONArray addresses() throws SocketException {
         JSONArray a=new JSONArray();Enumeration<NetworkInterface> ns=NetworkInterface.getNetworkInterfaces();
@@ -109,6 +94,9 @@ public final class RallyServer implements Closeable {
             case "/api/input":
                 if(p==null)return error(403,"Unknown racer");
                 p.steer=number(b,"steer",-1);p.gas=number(b,"gas",0);p.brake=number(b,"brake",0);p.drift=number(b,"drift",0);p.inputBoost=number(b,"boost",0);if(r.phase.equals("paused"))clear(p);p.lastInput=System.currentTimeMillis();p.connected=true;return ok();
+            case "/api/use":
+                if(p==null)return error(403,"Unknown racer");
+                int slot=b.optInt("slot",-1);if(!r.phase.equals("race")||slot<0||slot>2||!RacingRules.use(r,p,slot))return error(409,"Power-up unavailable");return ok();
             case "/api/leave":
                 if(p==null)return error(403,"Unknown racer");p.connected=false;clear(p);if(r.phase.equals("lobby")){r.players.remove(p);r.cars=new ArrayList<>(r.players);}return ok();
         }

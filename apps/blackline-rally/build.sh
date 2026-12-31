@@ -16,5 +16,5 @@ jar cf build/classes.jar -C build/classes .
 cp build/resources.apk build/unsigned.apk
 (cd build/dex && zip -q ../unsigned.apk classes*.dex)
 "$BUILD_TOOLS/zipalign" -f -p 4 build/unsigned.apk build/aligned.apk
-"$BUILD_TOOLS/apksigner" sign --ks "$KEYSTORE" --ks-key-alias blackline-rally --ks-pass env:STORE_PASSWORD --key-pass env:STORE_PASSWORD --out build/blackline-rally-v1.apk build/aligned.apk
-"$BUILD_TOOLS/apksigner" verify --verbose build/blackline-rally-v1.apk
+"$BUILD_TOOLS/apksigner" sign --ks "$KEYSTORE" --ks-key-alias blackline-rally --ks-pass env:STORE_PASSWORD --key-pass env:STORE_PASSWORD --out build/blackline-rally-v2.apk build/aligned.apk
+"$BUILD_TOOLS/apksigner" verify --verbose build/blackline-rally-v2.apk
