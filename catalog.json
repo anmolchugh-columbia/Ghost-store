@@ -16,12 +16,12 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush",
-      "versionName": "1.7",
-      "versionCode": 8,
-      "description": "Split-screen neon racing, 3 power-up slots, fans, podium results, D-pad controllers, dreamy music.",
+      "versionName": "1.8",
+      "versionCode": 9,
+      "description": "Split-screen neon racing, joystick phone controllers, host controls everything, 3 power-up slots, dreamy music.",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v17.apk.b64",
-      "sha256": "98ee99dc44820a0e673bb58333175582a2b220f81ebb47cf06b8bc923dce6b93",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v18.apk.b64",
+      "sha256": "32afe7941251b0229a3ab95b5d0249f1790ef5bbfda1c6f92e89c5b6f243f7be",
       "sizeBytes": 373607
     },
     {
