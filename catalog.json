@@ -49,13 +49,13 @@
     {
       "name": "Ghost Voice",
       "package": "com.anmol.ghostvoice",
-      "versionName": "0.3",
-      "versionCode": 3,
-      "description": "Talk to Ghost by voice from TV (POC). Scan QR for phone page; pair via BLE + SDK token; reply on TV speakers.",
+      "versionName": "0.5",
+      "versionCode": 5,
+      "description": "Talk to Ghost by voice from TV (POC). Scan QR for phone page; pair via BLE + SDK token; reply on TV speakers. Redesigned one-screen landing, D-pad focus fixed.",
       "color": "#78F0FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-voice-v03.apk.b64",
-      "sha256": "9da364d7bfcb2f9386d9cca80b4c14466ded84102c9c27160abe0dd2502ab943",
-      "sizeBytes": 332955
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-voice-v05.apk.b64",
+      "sha256": "bdb94c260bd869ea22e0ce36a87f7db3ce873e379ac51c861328bd6c270dfa37",
+      "sizeBytes": 337051
     }
   ]
 }
