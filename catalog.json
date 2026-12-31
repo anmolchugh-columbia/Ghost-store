@@ -5,13 +5,13 @@
     {
       "name": "Ghost Store",
       "package": "com.anmol.ghoststore2",
-      "versionName": "2.8",
-      "versionCode": 19,
-      "description": "Your personal Fire TV app store. New package for fresh tile; installs alongside old Store.",
+      "versionName": "2.9",
+      "versionCode": 20,
+      "description": "Your personal Fire TV app store. Sidebar focus switches views automatically.",
       "color": "#1463D8",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v28.apk.b64",
-      "sha256": "fede9ddb15611a6cba1f024c4619b9e261d029600a8535fbd1754522a902b9c3",
-      "sizeBytes": 386371
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v29.apk.b64",
+      "sha256": "0c34591138d763591b41abaca092359c4c275122a171dc700aeb00bbf86297b5",
+      "sizeBytes": 390467
     },
     {
       "name": "Neon Rush",
