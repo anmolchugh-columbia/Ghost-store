@@ -16,13 +16,13 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush",
-      "versionName": "1.6",
-      "versionCode": 7,
-      "description": "Split-screen neon racing, D-pad controllers, dreamy driving music/SFX, haptics (Android).",
+      "versionName": "1.7",
+      "versionCode": 8,
+      "description": "Split-screen neon racing, 3 power-up slots, fans, podium results, D-pad controllers, dreamy music.",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v16.apk.b64",
-      "sha256": "de181b78a8392e94fcf6c71e982fdea8c41e0683bd1203a5d186ad0a973a20a1",
-      "sizeBytes": 357223
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v17.apk.b64",
+      "sha256": "98ee99dc44820a0e673bb58333175582a2b220f81ebb47cf06b8bc923dce6b93",
+      "sizeBytes": 373607
     },
     {
       "name": "Neon Trivia",
