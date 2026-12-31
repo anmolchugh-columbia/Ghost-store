@@ -5,35 +5,35 @@
     {
       "name": "Ghost Store",
       "package": "com.anmol.ghoststore",
-      "versionName": "1.6",
-      "versionCode": 7,
+      "versionName": "1.7",
+      "versionCode": 8,
       "description": "Your personal Fire TV app store. Self-updates from here.",
       "color": "#1463D8",
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store.apk.b64",
-      "sha256": "6743436c4dc93fda6d8149ed2b8d815bb2227493a9dbccec7f491224c752044a",
-      "sizeBytes": 242473
+      "sha256": "e8a7793bda1a7d04a4cb669ca5969092949971adbe0bc37a2f431a0799f82ed9",
+      "sizeBytes": 254991
     },
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush",
-      "versionName": "1.3",
-      "versionCode": 4,
+      "versionName": "1.4",
+      "versionCode": 5,
       "description": "Split-screen neon racing, corner minimap, D-pad phone controllers, power-ups.",
       "color": "#00E5FF",
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush.apk.b64",
-      "sha256": "c3d72542afcb2b40807d877ce41bcd39afd1c6ba01b7c265f8fae24cec2857dd",
-      "sizeBytes": 356993
+      "sha256": "53a95fb8e97bb34b54e63e791db0522f922600b5df539a89c0c0413ecaaa8306",
+      "sizeBytes": 353127
     },
     {
       "name": "Neon Trivia",
       "package": "com.anmol.neontrivia",
-      "versionName": "1.2",
-      "versionCode": 3,
+      "versionName": "1.3",
+      "versionCode": 4,
       "description": "Neon party trivia for Fire TV",
       "color": "#FF2E88",
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-trivia.apk.b64",
-      "sha256": "85bb4d4dd83ccba3055394e4bdd67e1473bea05f0b83a1c565da982201cf7bf2",
-      "sizeBytes": 57985
+      "sha256": "a066a7001f6eb81b4954209ee211b8b99aa7548dd5aa4cd454c082a31e4d362e",
+      "sizeBytes": 54119
     }
   ]
 }
