@@ -5,12 +5,12 @@
     {
       "name": "Ghost Store",
       "package": "com.anmol.ghoststore",
-      "versionName": "1.7",
-      "versionCode": 8,
+      "versionName": "1.8",
+      "versionCode": 9,
       "description": "Your personal Fire TV app store. Self-updates from here.",
       "color": "#1463D8",
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store.apk.b64",
-      "sha256": "e8a7793bda1a7d04a4cb669ca5969092949971adbe0bc37a2f431a0799f82ed9",
+      "sha256": "22b7b78e1285346703b86dd556d8766814f989e72b157c63807d7c3b68e3ff12",
       "sizeBytes": 254991
     },
     {
