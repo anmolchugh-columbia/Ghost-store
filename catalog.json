@@ -5,12 +5,12 @@
     {
       "name": "Ghost Store",
       "package": "com.anmol.ghoststore2",
-      "versionName": "3.0",
-      "versionCode": 21,
-      "description": "Your personal Fire TV app store. OK on cards opens detail reliably.",
+      "versionName": "3.1",
+      "versionCode": 22,
+      "description": "Your personal Fire TV app store. Sidebar auto-switch debounced; debug strip shows key/focus.",
       "color": "#1463D8",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v30.apk.b64",
-      "sha256": "73bdbe01ebea932e2752807544f12443ddcf29e8584d331a42f5037a4bb58e5c",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v31.apk.b64",
+      "sha256": "cbceb1ec3859b416b2d1b9f15027cdcc992047892670711ea1bbfd3123450c5d",
       "sizeBytes": 390467
     },
     {
