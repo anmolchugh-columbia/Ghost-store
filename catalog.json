@@ -49,12 +49,12 @@
     {
       "name": "Ghost Voice",
       "package": "com.anmol.ghostvoice",
-      "versionName": "0.1",
-      "versionCode": 1,
+      "versionName": "0.2",
+      "versionCode": 2,
       "description": "Talk to Ghost by voice from TV (POC). Pair via BLE + SDK token; phone voice upload / headset mic; reply on TV speakers.",
       "color": "#78F0FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-voice-v01.apk.b64",
-      "sha256": "2b9f16a24dee0680fe190f93272bf8916d51f869787d277a93793a6941526ee3",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-voice-v02.apk.b64",
+      "sha256": "8f8435a7386e938295dc1dbc9b1b7550b6d48658dc086eb24dbf33ff0890325a",
       "sizeBytes": 66715
     }
   ]
