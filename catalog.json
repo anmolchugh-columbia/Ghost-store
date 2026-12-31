@@ -9,7 +9,7 @@
       "versionCode": 9,
       "description": "Your personal Fire TV app store. Self-updates from here.",
       "color": "#1463D8",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store.apk.b64",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v18.apk.b64",
       "sha256": "22b7b78e1285346703b86dd556d8766814f989e72b157c63807d7c3b68e3ff12",
       "sizeBytes": 254991
     },
@@ -20,7 +20,7 @@
       "versionCode": 6,
       "description": "Split-screen neon racing, D-pad controllers, music/SFX, haptics (Android).",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush.apk.b64",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v15.apk.b64",
       "sha256": "c3dbd8ce4f85c1c7246aa0a20e93b3fd357b70b0f58c17677b7b8b3648cc24cf",
       "sizeBytes": 357223
     },
@@ -31,7 +31,7 @@
       "versionCode": 4,
       "description": "Neon party trivia for Fire TV",
       "color": "#FF2E88",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-trivia.apk.b64",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-trivia-v13.apk.b64",
       "sha256": "a066a7001f6eb81b4954209ee211b8b99aa7548dd5aa4cd454c082a31e4d362e",
       "sizeBytes": 54119
     }
