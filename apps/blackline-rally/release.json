@@ -1,0 +1,20 @@
+{
+  "name": "Blackline Rally",
+  "package": "com.anmol.blacklinerally",
+  "versionName": "0.2.0",
+  "versionCode": 1,
+  "description": "Original couch racing for 1\u20134 players. Split-screen 3D Harbor Loop, phone controllers, AI rivals, drift, boost, and pause. Self-contained Fire TV host.",
+  "color": "#45E1ED",
+  "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v1.apk.b64",
+  "sha256": "a6fdebd80dc7f6801a2449ff57a4ac3788051f0fd0fcd643ed0f765109fdd332",
+  "sizeBytes": 46119,
+  "signingCertificateSha256": "e1069c72b4a55eb0bf89e0a0fe9b84dfbb331c64dddf9d20bb43abead54c1aa0",
+  "minSdkVersion": 23,
+  "targetSdkVersion": 28,
+  "verification": [
+    "APK compiles",
+    "apksigner v1/v2/v3 signatures verified",
+    "Embedded server desktop smoke passed"
+  ],
+  "physicalFireTvTested": false
+}
