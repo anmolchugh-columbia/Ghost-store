@@ -49,12 +49,12 @@
     {
       "name": "Ghost Voice",
       "package": "com.anmol.ghostvoice",
-      "versionName": "0.6",
-      "versionCode": 6,
-      "description": "Talk to Ghost by voice from TV (POC). Scan QR for phone page; pair via BLE + SDK token; reply on TV speakers. BLE advertise timeout fixed.",
+      "versionName": "0.7",
+      "versionCode": 7,
+      "description": "Talk to Ghost by voice from TV (POC). Scan QR for phone page; pair via BLE + SDK token; reply on TV speakers. BLE advertisement trimmed to 31-byte budget (name in scan response).",
       "color": "#78F0FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-voice-v06.apk.b64",
-      "sha256": "bc97711a68d297126b185e3e8009b90070600cf0261b8ccbf4ae4c87bfb36b9d",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-voice-v07.apk.b64",
+      "sha256": "252db8dd8ed2f8f438f1c11071235aa098eb1e02cc605e54b46d5a5a509c3e79",
       "sizeBytes": 337051
     }
   ]
