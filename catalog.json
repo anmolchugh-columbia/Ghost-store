@@ -45,6 +45,17 @@
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v2.apk.b64",
       "sha256": "3dd2db708f790e3135ad3430a7ee5887eaa6d23a3a52703f6c6f1596d7f00b0a",
       "sizeBytes": 54382
+    },
+    {
+      "name": "Tile Test",
+      "package": "com.anmol.tiletest",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "description": "Diagnostic: new package to isolate Fire TV tile cache vs icon spec. Install and check home tile.",
+      "color": "#00E5FF",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/tile-test-v10.apk.b64",
+      "sha256": "4651da6aca534c053dc8423608946e2829f069a4c099eaa4d0779db6c4971bbe",
+      "sizeBytes": 17113
     }
   ]
 }
