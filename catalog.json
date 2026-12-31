@@ -4,36 +4,36 @@
   "apps": [
     {
       "name": "Ghost Store",
-      "package": "com.anmol.ghoststore",
-      "versionName": "2.7",
-      "versionCode": 18,
-      "description": "Your personal Fire TV app store. Self-updates from here.",
+      "package": "com.anmol.ghoststore2",
+      "versionName": "2.8",
+      "versionCode": 19,
+      "description": "Your personal Fire TV app store. New package for fresh tile; installs alongside old Store.",
       "color": "#1463D8",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v27.apk.b64",
-      "sha256": "47ec15a378eff8541d2f776b4c8650dfee93fd43f9f69b50a8045cafec63288f",
-      "sizeBytes": 427331
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/ghost-store-v28.apk.b64",
+      "sha256": "fede9ddb15611a6cba1f024c4619b9e261d029600a8535fbd1754522a902b9c3",
+      "sizeBytes": 386371
     },
     {
       "name": "Neon Rush",
-      "package": "com.anmol.neonrush",
-      "versionName": "2.1",
-      "versionCode": 12,
-      "description": "Split-screen neon racing, decluttered joystick phone controllers, host menu, 3 power-up slots, dreamy music.",
+      "package": "com.anmol.neonrush2",
+      "versionName": "2.2",
+      "versionCode": 13,
+      "description": "Split-screen neon racing, joystick phone controllers, host menu, 3 power-up slots, dreamy music. New package for fresh tile.",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v21.apk.b64",
-      "sha256": "28ef9bc2a04fb5557ef743b18375f219ae0b8260c586002b4e02cf64d57c7f69",
-      "sizeBytes": 459931
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v22.apk.b64",
+      "sha256": "b17391cf054658ca9b38b07f78de3f5b152992d4c3921d67e4b0b7caa69740ea",
+      "sizeBytes": 492699
     },
     {
       "name": "Neon Trivia",
-      "package": "com.anmol.neontrivia",
-      "versionName": "1.4",
-      "versionCode": 5,
-      "description": "Neon party trivia for Fire TV",
+      "package": "com.anmol.neontrivia2",
+      "versionName": "1.5",
+      "versionCode": 6,
+      "description": "Neon party trivia for Fire TV. New package for fresh tile.",
       "color": "#FF2E88",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-trivia-v14.apk.b64",
-      "sha256": "c0032c4fd74507ed5a92568cc0cbda8a705d5a5cec4b80da3366c7f984f761ac",
-      "sizeBytes": 132251
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-trivia-v15.apk.b64",
+      "sha256": "cfa00139f27172da47d1947fe7e5e59586cc713320df31f12b47fccb9eec038c",
+      "sizeBytes": 140443
     },
     {
       "name": "Blackline Rally",
@@ -45,17 +45,6 @@
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v2.apk.b64",
       "sha256": "3dd2db708f790e3135ad3430a7ee5887eaa6d23a3a52703f6c6f1596d7f00b0a",
       "sizeBytes": 54382
-    },
-    {
-      "name": "Tile Test",
-      "package": "com.anmol.tiletest",
-      "versionName": "1.0",
-      "versionCode": 1,
-      "description": "Diagnostic: new package to isolate Fire TV tile cache vs icon spec. Install and check home tile.",
-      "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/tile-test-v10.apk.b64",
-      "sha256": "4651da6aca534c053dc8423608946e2829f069a4c099eaa4d0779db6c4971bbe",
-      "sizeBytes": 17113
     }
   ]
 }
