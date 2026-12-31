@@ -38,13 +38,13 @@
     {
       "name": "Blackline Rally",
       "package": "com.anmol.blacklinerally",
-      "versionName": "0.2.0",
-      "versionCode": 1,
-      "description": "Original couch racing for 1–4 players. Split-screen 3D Harbor Loop, phone controllers, AI rivals, drift, boost, and pause. Self-contained Fire TV host.",
+      "versionName": "0.3.0",
+      "versionCode": 2,
+      "description": "Original combat racing: 3 power-up slots, guided attacks, shields, repair, drift turbo, weightier handling, and upgraded night visuals. Phones control the race.",
       "color": "#45E1ED",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v1.apk.b64",
-      "sha256": "a6fdebd80dc7f6801a2449ff57a4ac3788051f0fd0fcd643ed0f765109fdd332",
-      "sizeBytes": 46119
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v2.apk.b64",
+      "sha256": "3dd2db708f790e3135ad3430a7ee5887eaa6d23a3a52703f6c6f1596d7f00b0a",
+      "sizeBytes": 54382
     }
   ]
 }

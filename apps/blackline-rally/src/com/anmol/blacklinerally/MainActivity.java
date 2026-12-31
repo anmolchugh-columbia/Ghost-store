@@ -65,6 +65,9 @@ public final class MainActivity extends Activity {
     @Override public boolean dispatchKeyEvent(KeyEvent e) {
         String action = null;
         switch (e.getKeyCode()) {
+            case KeyEvent.KEYCODE_MEDIA_REWIND: case KeyEvent.KEYCODE_BUTTON_X: action="slot0"; break;
+            case KeyEvent.KEYCODE_MEDIA_FAST_FORWARD: case KeyEvent.KEYCODE_BUTTON_Y: action="slot1"; break;
+            case KeyEvent.KEYCODE_MEDIA_NEXT: case KeyEvent.KEYCODE_BUTTON_B: action="slot2"; break;
             case KeyEvent.KEYCODE_DPAD_LEFT: action="left"; break;
             case KeyEvent.KEYCODE_DPAD_RIGHT: action="right"; break;
             case KeyEvent.KEYCODE_DPAD_UP: action="up"; break;

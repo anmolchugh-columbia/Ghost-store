@@ -1,20 +1,21 @@
 {
   "name": "Blackline Rally",
   "package": "com.anmol.blacklinerally",
-  "versionName": "0.2.0",
-  "versionCode": 1,
-  "description": "Original couch racing for 1\u20134 players. Split-screen 3D Harbor Loop, phone controllers, AI rivals, drift, boost, and pause. Self-contained Fire TV host.",
+  "versionName": "0.3.0",
+  "versionCode": 2,
+  "description": "Original combat racing: 3 power-up slots, guided attacks, shields, repair, drift turbo, weightier handling, and upgraded night visuals. Phones control the race.",
   "color": "#45E1ED",
-  "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v1.apk.b64",
-  "sha256": "a6fdebd80dc7f6801a2449ff57a4ac3788051f0fd0fcd643ed0f765109fdd332",
-  "sizeBytes": 46119,
+  "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v2.apk.b64",
+  "sha256": "3dd2db708f790e3135ad3430a7ee5887eaa6d23a3a52703f6c6f1596d7f00b0a",
+  "sizeBytes": 54382,
   "signingCertificateSha256": "e1069c72b4a55eb0bf89e0a0fe9b84dfbb331c64dddf9d20bb43abead54c1aa0",
   "minSdkVersion": 23,
   "targetSdkVersion": 28,
   "verification": [
-    "APK compiles",
-    "apksigner v1/v2/v3 signatures verified",
-    "Embedded server desktop smoke passed"
+    "APK builds and signatures verify",
+    "Native multiplayer smoke passed",
+    "Deterministic combat checks passed",
+    "Chrome rendering/HUD/keyboard acceleration checked"
   ],
   "physicalFireTvTested": false
 }
