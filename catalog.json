@@ -34,6 +34,17 @@
       "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-trivia-v13.apk.b64",
       "sha256": "a066a7001f6eb81b4954209ee211b8b99aa7548dd5aa4cd454c082a31e4d362e",
       "sizeBytes": 54119
+    },
+    {
+      "name": "Blackline Rally",
+      "package": "com.anmol.blacklinerally",
+      "versionName": "0.2.0",
+      "versionCode": 1,
+      "description": "Original couch racing for 1–4 players. Split-screen 3D Harbor Loop, phone controllers, AI rivals, drift, boost, and pause. Self-contained Fire TV host.",
+      "color": "#45E1ED",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/blackline-rally-v1.apk.b64",
+      "sha256": "a6fdebd80dc7f6801a2449ff57a4ac3788051f0fd0fcd643ed0f765109fdd332",
+      "sizeBytes": 46119
     }
   ]
 }
