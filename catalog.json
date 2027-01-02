@@ -16,12 +16,12 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush2",
-      "versionName": "2.3",
-      "versionCode": 14,
-      "description": "4 randomized tracks (Downtown/Coast/Alps/Canyon), sparser power-ups, 2-slot queue, redesigned lobby with track card.",
+      "versionName": "2.4",
+      "versionCode": 15,
+      "description": "4 randomized tracks, sparser power-ups, simplified lobby: all buttons visible.",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v23.apk.b64",
-      "sha256": "f67dae7fca9d11bfe58f46b6327d809f7000819d6b0a2bbe11b0c688346b52f3",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v24.apk.b64",
+      "sha256": "f6f6d405b6822e3ee793a977b79462ca789d427dec61edff72e35aec0d5fd353",
       "sizeBytes": 496795
     },
     {
