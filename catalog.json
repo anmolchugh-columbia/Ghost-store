@@ -16,13 +16,13 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush2",
-      "versionName": "2.2",
-      "versionCode": 13,
-      "description": "Split-screen neon racing, joystick phone controllers, host menu, 3 power-up slots, dreamy music. New package for fresh tile.",
+      "versionName": "2.3",
+      "versionCode": 14,
+      "description": "4 randomized tracks (Downtown/Coast/Alps/Canyon), sparser power-ups, 2-slot queue, redesigned lobby with track card.",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v22.apk.b64",
-      "sha256": "b17391cf054658ca9b38b07f78de3f5b152992d4c3921d67e4b0b7caa69740ea",
-      "sizeBytes": 492699
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v23.apk.b64",
+      "sha256": "f67dae7fca9d11bfe58f46b6327d809f7000819d6b0a2bbe11b0c688346b52f3",
+      "sizeBytes": 496795
     },
     {
       "name": "Neon Trivia",
