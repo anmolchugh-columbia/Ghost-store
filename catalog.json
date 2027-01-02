@@ -16,12 +16,12 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush2",
-      "versionName": "2.4",
-      "versionCode": 15,
-      "description": "4 randomized tracks, sparser power-ups, simplified lobby: all buttons visible.",
+      "versionName": "2.5",
+      "versionCode": 16,
+      "description": "Simplified lobby, guardrails (bounce/sparks), rear mirror + hit banners, 4 randomized tracks.",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v24.apk.b64",
-      "sha256": "f6f6d405b6822e3ee793a977b79462ca789d427dec61edff72e35aec0d5fd353",
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v25.apk.b64",
+      "sha256": "f385f92a010b1cffeeec2664716fcc060a00b7f1726a19fd621a46816e5fb479",
       "sizeBytes": 496795
     },
     {
