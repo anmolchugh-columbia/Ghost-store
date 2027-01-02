@@ -16,13 +16,13 @@
     {
       "name": "Neon Rush",
       "package": "com.anmol.neonrush2",
-      "versionName": "2.5",
-      "versionCode": 16,
-      "description": "Simplified lobby, guardrails (bounce/sparks), rear mirror + hit banners, 4 randomized tracks.",
+      "versionName": "2.6",
+      "versionCode": 17,
+      "description": "Huge name plates + quadrant labels, faster 4P split-screen, power-ups never block each other (unusable items held, skipped).",
       "color": "#00E5FF",
-      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v25.apk.b64",
-      "sha256": "f385f92a010b1cffeeec2664716fcc060a00b7f1726a19fd621a46816e5fb479",
-      "sizeBytes": 496795
+      "apkUrl": "https://raw.githubusercontent.com/anmolchugh-columbia/Ghost-store/main/neon-rush-v26.apk.b64",
+      "sha256": "3a1455393aa058eb38b359e4de65199d825698cb438ec98bc5a32d62eb4bb3df",
+      "sizeBytes": 500891
     },
     {
       "name": "Neon Trivia",
